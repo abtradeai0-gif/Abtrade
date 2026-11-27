@@ -10,8 +10,7 @@
 ## وب‌سایت
 صفحه اصلی در فایل `index.html` قرار دارد و برای GitHub Pages آماده شده است.
 
-آدرس مورد انتظار:
-https://abtradeai0-gif.github.io/Abtrade/
+آدرس انتشار: https://abtradeai0-gif.github.io/Abtrade/
 
 ## ساختار فعلی
 - `index.html` — وب‌سایت واکنش‌گرا و فارسی مجموعه.
@@ -27,3 +26,5 @@ https://abtradeai0-gif.github.io/Abtrade/
 مخزن اصلی: https://github.com/abtradeai0-gif/Abtrade
 
 این مخزن فعلاً میزبان وب‌سایت مادر AB Group است. محصولات مستقل AB Trade و AB Smart Commerce می‌توانند در مخزن‌ها و دامنه‌های جداگانه توسعه و منتشر شوند.
+
+آخرین بازبینی انتشار: 2026-11-27.
