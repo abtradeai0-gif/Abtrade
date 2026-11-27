@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://abtradeai0-gif.github.io/Abtrade/sitemap.xml
